@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Journey</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="hero">
+            <h1>The Journey</h1>
+
+            <p class="tagline">
+                Every feeling is part of the journey.
+            </p>
+        </header>
+
+        <section class="card">
+
+            <h2>How are you feeling today?</h2>
+
+            <div class="moods">
+                <button class="mood" data-mood="😭">😭</button>
+                <button class="mood" data-mood="😔">😔</button>
+                <button class="mood" data-mood="😐">😐</button>
+                <button class="mood" data-mood="😊">😊</button>
+                <button class="mood" data-mood="🤩">🤩</button>
+            </div>
+
+            <p id="question" class="question">
+                Select a mood to begin.
+            </p>
+
+            <p id="quote" class="quote"></p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>What are you listening to?</h2>
+
+            <input
+                type="text"
+                id="song"
+                placeholder="Song title"
+            >
+
+            <input
+                type="text"
+                id="artist"
+                placeholder="Artist"
+            >
+
+        </section>
+
+        <section class="card">
+
+            <h2>Write about your day</h2>
+
+            <textarea
+                id="diaryText"
+                placeholder="Start writing..."
+            ></textarea>
+
+            <button id="saveBtn">
+                Save Entry
+            </button>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Your Mood Journey</h2>
+
+            <div class="chart-container">
+                <canvas id="moodChart"></canvas>
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Previous Entries</h2>
+
+            <div id="history"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
